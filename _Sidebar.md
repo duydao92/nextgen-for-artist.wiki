@@ -1,5 +1,5 @@
 # Home
 
-## MVP List
-## User Story
-## DB Schema
+* MVP List
+* User Story
+* DB Schema
